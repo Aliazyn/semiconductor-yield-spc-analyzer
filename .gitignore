@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+
+# Jupyter / IDE
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+
+# Raw local datasets (keep repo lightweight)
+secom.csv
